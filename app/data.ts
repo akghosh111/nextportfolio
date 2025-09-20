@@ -6,7 +6,7 @@ type Project = {
   id: string
 }
 
-type WorkExperience = {
+type Education = {
   company: string
   title: string
   start: string
@@ -47,79 +47,77 @@ export const PROJECTS: Project[] = [
   },
 ]
 
-export const WORK_EXPERIENCE: WorkExperience[] = [
+export const EDUCATION: Education[] = [
   {
-    company: 'Reglazed Studio',
-    title: 'CEO',
+    company: 'Vellore Institute of Technology',
+    title: 'MCA Online',
     start: '2024',
     end: 'Present',
-    link: 'https://ibelick.com',
-    id: 'work1',
+    link: '',
+    id: 'edu1',
   },
   {
-    company: 'Freelance',
-    title: 'Design Engineer',
-    start: '2022',
-    end: '2024',
-    link: 'https://ibelick.com',
-    id: 'work2',
-  },
-  {
-    company: 'Freelance',
-    title: 'Front-end Developer',
-    start: '2017',
-    end: 'Present',
-    link: 'https://ibelick.com',
-    id: 'work3',
+    company: 'North Bengal St. Xaviers College',
+    title: 'BSc. Computer Science Honours',
+    start: '2020',
+    end: '2023',
+    link: '',
+    id: 'edu2',
   },
 ]
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    title: 'Exploring the Intersection of Design, AI, and Design Engineering',
-    description: 'How AI is changing the way we design',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
+    title: 'Why you should STOP asking for advice',
+    description: 'literally what the title says ...',
+    link: 'https://anukiranghosh.medium.com/why-you-should-stop-asking-for-advice-85721b1584c1',
     uid: 'blog-1',
   },
   {
-    title: 'Why I left my job to start my own company',
+    title: 'Accountability is highly underrated',
     description:
-      'A deep dive into my decision to leave my job and start my own company',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
+      'I believe accountability is the most important life skill or rather a trait a person should possess. Even though it is obvious, it is highly underrated.',
+    link: 'https://anukiranghosh.medium.com/in-20-years-of-my-life-i-have-met-people-who-are-highly-accountable-people-who-lack-b977a7b41582',
     uid: 'blog-2',
   },
   {
-    title: 'What I learned from my first year of freelancing',
+    title: 'JavaScript - the interesting bits',
     description:
-      'A look back at my first year of freelancing and what I learned',
-    link: '/blog/exploring-the-intersection-of-design-ai-and-design-engineering',
+      'A peek into the inner working of JS',
+    link: 'https://theanukiranghosh.medium.com/javascript-the-interesting-bits-part-1-2d875208af65',
     uid: 'blog-3',
   },
   {
-    title: 'How to Export Metadata from MDX for Next.js SEO',
-    description: 'A guide on exporting metadata from MDX files to leverage Next.js SEO features.',
-    link: '/blog/example-mdx-metadata',
+    title: 'How I Built OpenAI’s Whisper API Before It Was Even Released',
+    description: 'Whisper is a general-purpose speech recognition model trained on 680,000 hours of multilingual data. ...',
+    link: 'https://anukiranghosh.medium.com/how-i-built-openais-whisper-api-before-it-was-even-released-e02312227aa',
     uid: 'blog-4',
+  },
+  {
+    title: 'Winning the Inter-College Seminar at St. Joseph’s College, Darjeeling',
+    description: 'Winning my 1st Inter-College event',
+    link: 'https://anukiranghosh.medium.com/winning-the-inter-college-seminar-at-st-josephs-college-darjeeling-4cc178407a21',
+    uid: 'blog-5',
   },
 ]
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: 'Github',
-    link: 'https://github.com/ibelick',
+    link: 'https://github.com/akghosh111',
   },
   {
     label: 'Twitter',
-    link: 'https://twitter.com/ibelick',
+    link: 'https://twitter.com/anukiranghosh',
   },
   {
     label: 'LinkedIn',
-    link: 'https://www.linkedin.com/in/ibelick',
+    link: 'https://www.linkedin.com/in/anukiranghosh',
   },
   {
     label: 'Instagram',
-    link: 'https://www.instagram.com/ibelick',
+    link: 'https://www.instagram.com/anukiranghosh',
   },
 ]
 
-export const EMAIL = 'your@email.com'
+export const EMAIL = 'admin@anukiranghosh.com'
